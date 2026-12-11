@@ -1,5 +1,21 @@
 @import "tailwindcss";
 
+/*
+ * Single source of truth for this exhibit's color palette.
+ * Update tokens here so every Tailwind utility (`bg-canvas`, `bg-surface`,
+ * `text-ink`, `text-accent`, `border-border`, etc.) updates across all screens.
+ */
+@theme {
+  --color-canvas: #0b0f17;
+  --color-surface: #111827;
+  --color-border: #334155;
+  --color-border-subtle: #1e293b;
+  --color-ink: #f8fafc;
+  --color-ink-muted: #94a3b8;
+  --color-accent: #34d399;
+  --color-accent-strong: #10b981;
+}
+
 @layer base {
   html,
   body,
@@ -10,8 +26,8 @@
     user-select: none;
     -webkit-user-select: none;
     touch-action: manipulation;
-    background-color: #0b0f17;
-    color: #f8fafc;
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
   }
 
   button {
