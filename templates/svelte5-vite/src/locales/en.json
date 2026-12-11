@@ -1,0 +1,15 @@
+{
+  "title": "BrightSign Exhibit",
+  "subtitle": "Svelte 5 + Vite + Sharp starter is ready to test.",
+  "touchTest": "Touch Test",
+  "taps": "Taps",
+  "reset": "Reset",
+  "screensaver": {
+    "title": "Touch the screen to begin",
+    "subtitle": "Idle mode"
+  },
+  "status": {
+    "resolution": "Viewport resolution",
+    "protocol": "Protocol"
+  }
+}

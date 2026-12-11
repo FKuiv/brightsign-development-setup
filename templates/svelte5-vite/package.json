@@ -1,0 +1,35 @@
+{
+  "name": "__PROJECT_NAME__",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "node scripts/optimize-media.mjs && vite build",
+    "build:app": "vite build",
+    "preview": "vite preview --host",
+    "check": "svelte-check --tsconfig ./tsconfig.json",
+    "format": "prettier --write .",
+    "media": "node scripts/optimize-media.mjs",
+    "media:force": "node scripts/optimize-media.mjs --force",
+    "media:tune": "node scripts/optimize-media.mjs --tune",
+    "media:inspect": "node scripts/optimize-media.mjs --inspect",
+    "brightsign:dev-autorun": "node scripts/make-dev-autorun.mjs",
+    "deploy:sd": "node scripts/deploy-sd.mjs"
+  },
+  "devDependencies": {
+    "@sveltejs/vite-plugin-svelte": "^7.3.3",
+    "@tailwindcss/vite": "^4.3.5",
+    "@tsconfig/svelte": "^5.0.9",
+    "@types/node": "^22.0.0",
+    "prettier": "^3.10.2",
+    "prettier-plugin-svelte": "^4.2.0",
+    "prettier-plugin-tailwindcss": "^0.8.1",
+    "sharp": "^0.35.6",
+    "svelte": "^5.60.2",
+    "svelte-check": "^4.7.9",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.2"
+  }
+}

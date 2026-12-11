@@ -1,0 +1,7 @@
+node_modules/
+dist/
+public/media/
+.media-cache.json
+brightsign/autorun.dev.generated.brs
+.DS_Store
+*.log

@@ -1,0 +1,15 @@
+{
+  "title": "BrightSign eksponaat",
+  "subtitle": "Svelte 5 + Vite + Sharp mall on valmis testimiseks.",
+  "touchTest": "Puutekatse",
+  "taps": "Puudutusi",
+  "reset": "Lähtesta",
+  "screensaver": {
+    "title": "Puuduta ekraani alustamiseks",
+    "subtitle": "Ooterežiim"
+  },
+  "status": {
+    "resolution": "Ekraani resolutsioon",
+    "protocol": "Protokoll"
+  }
+}
