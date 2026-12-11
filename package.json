@@ -1,14 +1,22 @@
 {
   "name": "svelte-brightsign-setup",
-  "version": "1.0.0",
-  "description": "Setup svelte project for Brightsign",
-  "main": "index.js",
+  "version": "2.0.0",
+  "description": "Scaffold lightweight Svelte 5 + Vite + Sharp projects for BrightSign media players",
+  "type": "module",
+  "bin": {
+    "svelte-brightsign": "./bin/cli.mjs"
+  },
+  "files": [
+    "bin/",
+    "templates/"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "link:global": "pnpm link --global",
+    "test:smoke": "node scripts/smoke-test.mjs"
   },
   "author": "Fred Kuiv",
-  "license": "ISC",
-  "bin": {
-    "svelte-brightsign": "./index.js"
-  }
+  "license": "ISC"
 }
