@@ -19,10 +19,10 @@ CLI scaffolder for lightweight, offline-first **Svelte 5 + Vite + Tailwind CSS v
 Link this CLI globally once from this repository:
 
 ```bash
-pnpm link --global
+pnpm add --global link:.
 ```
 
-Verify the link:
+Or run `pnpm link:global`. Verify the link:
 
 ```bash
 pnpm list -g --depth=0

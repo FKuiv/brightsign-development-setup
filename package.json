@@ -14,7 +14,7 @@
     "node": ">=20.0.0"
   },
   "scripts": {
-    "link:global": "pnpm link --global",
+    "link:global": "pnpm add --global link:.",
     "test:smoke": "node scripts/smoke-test.mjs"
   },
   "author": "Fred Kuiv",
